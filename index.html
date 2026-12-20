@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ME2.5 商品目录 · Ascended Heroes</title>
+  <meta name="description" content="Mega Evolution Ascended Heroes（ME2.5）密封商品目录与马来西亚公开参考价。" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">AH</span>
+        <span>
+          <strong>ME2.5 商品目录</strong>
+          <small>Ascended Heroes 密封商品</small>
+        </span>
+      </a>
+      <nav>
+        <a href="#catalog">商品</a>
+        <a href="#prices">价目</a>
+        <a href="#notes">说明</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow">Mega Evolution · 特殊系列 · 2026-01-30</p>
+      <h1>Ascended Heroes<br />密封商品与参考价</h1>
+      <p class="lede">这里整理 ME2.5 常见密封商品、包装内容和马来西亚公开标价。价格是检索到的参考价，不是本站售价。</p>
+      <div class="hero-stats" id="hero-stats"></div>
+    </section>
+
+    <section class="wrap catalog" id="catalog">
+      <div class="toolbar">
+        <label class="search">
+          <span>搜索</span>
+          <input id="search" type="search" placeholder="商品名、内容或规格" />
+        </label>
+        <div class="filters" id="filters" role="tablist" aria-label="商品分类"></div>
+        <label class="sort">
+          <span>排序</span>
+          <select id="sort">
+            <option value="featured">默认</option>
+            <option value="price-asc">价格从低到高</option>
+            <option value="price-desc">价格从高到低</option>
+            <option value="packs">补充包数量</option>
+          </select>
+        </label>
+      </div>
+      <p class="result-line" id="result-line"></p>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="wrap prices" id="prices">
+      <div class="section-head">
+        <h2>价目一览</h2>
+        <p>单位为马来西亚令吉。核对日期：2026-12-21。不含运费。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>商品</th>
+              <th>补充包</th>
+              <th>参考价</th>
+              <th>状态</th>
+              <th>来源</th>
+            </tr>
+          </thead>
+          <tbody id="price-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="wrap notes" id="notes">
+      <h2>关于图片和价格</h2>
+      <div class="note-grid">
+        <article>
+          <h3>示意图</h3>
+          <p>商品图是本站绘制的包装示意，用来区分补充包、礼盒、铁盒和海报盒。官网和各店的实拍图、卡面图都有版权，没有放进这个站点。</p>
+        </article>
+        <article>
+          <h3>参考价</h3>
+          <p>价格来自马来西亚店铺和比价页的公开标价。同一商品在不同店差价很大，缺货商品标的是最近看到的挂牌价。</p>
+        </article>
+        <article>
+          <h3>非官方</h3>
+          <p>这是独立整理的商品目录，与 The Pokémon Company、Nintendo、Creatures、GAME FREAK 没有关联，也不提供下单。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Pokémon 及相关名称为其权利人所有。本页只整理公开商品信息和参考价。</p>
+  </footer>
+
+  <dialog id="detail" class="detail">
+    <form method="dialog" class="detail-close">
+      <button type="submit" aria-label="关闭">关闭</button>
+    </form>
+    <div id="detail-body"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
